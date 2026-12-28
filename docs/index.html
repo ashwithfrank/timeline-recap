@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timeline Recap</title>
+<style>
+:root{--ink:#111;--bg:#fdf6e3;--y:#ffd803;--p:#ff6ac1;--c:#4de1ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:700 16px/1.5 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:20px;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+header{grid-column:1/-1}h1{display:inline-block;margin:0;padding:4px 16px;font-size:2.2rem;text-transform:uppercase;background:var(--y);transform:rotate(-1deg)}
+h1,.box,button,select,input,canvas{border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.box{background:#fff;padding:16px;margin-bottom:20px}
+input,select,button{font:inherit;width:100%;padding:10px;margin:6px 0 14px;background:#fff;color:var(--ink)}
+button{background:var(--p);cursor:pointer;text-transform:uppercase}#rec{background:var(--c)}
+button:active{transform:translate(6px,6px);box-shadow:none}button:disabled{background:#ccc;cursor:not-allowed}
+canvas{width:100%;max-width:360px;aspect-ratio:9/16;background:#0c1b2e;justify-self:center}
+a{color:inherit}
+</style></head><body><main>
+<header><h1>Timeline Recap</h1><p>Turn your Google Maps Timeline into a 28-second travel video.</p></header>
+<section>
+ <div class="box">
+  <label>1. Timeline.json<input type="file" id="file" accept=".json,application/json"></label>
+  <label>2. Year<select id="year" disabled></select></label>
+  <button id="play" disabled>▶ Preview</button>
+  <button id="rec" disabled>● Record &amp; download</button>
+  <div id="status" role="status">Choose your file to start.</div>
+ </div>
+ <div class="box" style="background:var(--y)">🔒 Your file is read in this browser and is not uploaded. Map tiles are requested from EOX, so their server can see which areas you view. Routes can reveal where you live.</div>
+ <div class="box">Get the file on Android: Settings → Location → Location services → Timeline → Export Timeline data. Keep this tab visible while recording.</div>
+</section>
+<canvas id="cv" width="720" height="1280"></canvas>
+</main>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,7 @@
+Timeline*.json
+places.json
+tile_cache/
+*.mp4
+*.webm
+*.geojson
+__pycache__/
