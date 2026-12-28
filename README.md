@@ -4,6 +4,11 @@ Turn a Google Maps `Timeline.json` export into a 28-second vertical travel anima
 
 **Live app:** https://ashwithfrank.github.io/timeline-recap/
 
+## Demo
+![Timeline Recap web app playing a year of trips](docs/demo.gif)
+
+[▶ Watch in full quality](https://ashwithfrank.github.io/timeline-recap/demo.mp4) (animation shown at 2× speed)
+
 ## Get your data
 Android: Settings → Location → Location services → Timeline → Export Timeline data.
 
